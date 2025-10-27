@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap&#039;");
+@import "tailwindcss";
+body {
+  height: 100vh;
+  background-color: #f1f5f8;
+  color: black;
+  font-family: "Greate-Vibes";
+}
+#root {
+  height: 100%;
+}
